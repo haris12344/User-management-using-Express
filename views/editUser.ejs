@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Users.</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-green-100">
+    <div class="flex justify-between items-center py-6 px-20 border-b">
+        <a href="/" class="font-black text-2xl">User Management</a>
+        <a href="/addUser" class="font-bold text-xl">Add User</a>
+    </div>
+    <div class="mx-auto w-[500px] mt-20 border border-neutral-400 p-4 rounded-lg bg-black text-white">
+        <h1 class="font-bold text-3xl underline text-blue-700">Update details of Users.</h1>
+        <p class="font-semibold text-xl mt-2 text-justify">Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium deserunt pariatur consectetur ullam esse maxime, fugit animi dicta obcaecati sint!</p>
+        <form action="/editUser" method="post" class="mt-6"> 
+        <input type="hidden" name="id" value="<%= id%>">
+        <input value="<%= user.name%>" type="text" name="name" required class="focus:border focus:outline-none py-3 px-5 rounded-lg focus:border-blue-600 w-full bg-neutral-800" placeholder="Enter the name.">
+        <input value="<%= user.email%>" type="email" name="email" required class=" mt-4 focus:border focus:outline-none py-3 px-5 rounded-lg focus:border-blue-600 w-full bg-neutral-800" placeholder="Enter the email.">
+        <input value="<%= user.img%>" type="text" name="img" required class="mt-4 focus:border focus:outline-none py-3 px-5 rounded-lg focus:border-blue-600 w-full bg-neutral-800" placeholder="Enter the image URL.">
+        <button type="submit" class="bg-yellow-600 hover:bg-yellow-700 text-white font-bold px-4 py-2 rounded-lg mt-4">Add user
+        </button>
+        </form>
+    </div>
+</body>
+</html>
